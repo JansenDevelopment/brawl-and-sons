@@ -31,7 +31,7 @@ There is a fifth stage, the **Night Foundry**. It is warm there.
 
 <img src="images/choose.jpg" alt="The screen in which everybody chooses a fighter" width="100%">
 
-Eleven fighters, each with moves and a trick of their own:
+Eleven fighters, all with their own moves and nearly all with a trick:
 
 | Fighter | Who is that? |
 |---|---|
