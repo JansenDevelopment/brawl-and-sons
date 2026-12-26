@@ -26,8 +26,10 @@ The more damage you take, the further you fly. There is no health bar to run out
 | **Winter Market.** Two stalls and a gap in the ice. | **Gyro Dock.** Where everybody learns to fall. |
 | <img src="images/funfair.jpg" alt="Four fighters around a Ferris wheel at a funfair in the snow"> | <img src="images/night-train.jpg" alt="Four fighters on the roof of a train that rides through snowy mountains"> |
 | **The Funfair.** The Ferris wheel does not stop for you. | **The Night Train.** Up on the roof, and there is no conductor. |
+| <img src="images/new-year.jpg" alt="Fighters on a town square at midnight, between fountains of sparks and under fireworks"> | <img src="images/old-puffer.jpg" alt="Four fighters against a giant snowman with a steam engine in his belly"> |
+| **New Year's Eve.** Watch the clock. At twelve it gets loud. | **Old Puffer.** Not a stage. A problem. |
 
-There is a seventh stage, the **Night Foundry**. It is warm there.
+There is one more stage, the **Night Foundry**. It is warm there.
 
 ## More than a fight
 
@@ -36,9 +38,12 @@ There is a seventh stage, the **Night Foundry**. It is warm there.
 | **The Fight** | Stay on the screen longer than your relatives. |
 | **The Crown** | Wear the crown for 30 seconds. A hard hit knocks it off. |
 | **Big Bauble** | Two teams, one enormous bauble. Knock it through the wreath of the others. |
+| **Old Puffer** | All together against a giant snowman. There turns out to be a steam engine in him, and you share your lives. |
 | **Last round** | One life each, and everybody starts at 100%. Again, and again. |
 | **Crazy rules** | Low gravity, a slippery floor, twice the distance or raining crates. The game picks, or you do. |
 
+After a match you get to see its best moment again, so nobody can deny anything.
+
 Win things and you earn medals. They do nothing at all, and you will want them.
 
 ## Pick a fighter
