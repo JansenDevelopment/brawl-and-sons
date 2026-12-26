@@ -42,8 +42,8 @@ There is one more stage, the **Night Foundry**. It is warm there.
 | **Last round** | One life each, and everybody starts at 100%. Again, and again. |
 | **Crazy rules** | Low gravity, a slippery floor, twice the distance or raining crates. The game picks, or you do. |
 
-After a match you get to see its best moment again, so nobody can deny anything.
-
+After a match you get to see its best moment again, so nobody can deny anything.
+
 Win things and you earn medals. They do nothing at all, and you will want them.
 
 ## Pick a fighter
@@ -83,7 +83,11 @@ Crates, soup tins, mallets, snowballs, a sled and worse fall from the sky. You c
 
 ## Download
 
-The complete game is not here yet. What is on the [releases page](https://github.com/JansenDevelopment/brawl-and-sons/releases) now are updates, which a game that is already installed fetches by itself: it asks in the main menu, and checks the signature first.
+**Android and Android TV:** take the `.apk` from the [latest release](https://github.com/JansenDevelopment/brawl-and-sons/releases/latest) and open it on the device. Android asks once whether you trust the place it came from, because this is not a shop. You need a controller to fight; for the menus a finger will do.
+
+**Windows:** not here yet. The files that end in `.pck` are updates.
+
+A game that is installed fetches its own updates: it asks in the main menu, and checks the signature first.
 
 The game itself speaks Dutch.
 
